@@ -1,0 +1,35 @@
+What is Pokemon?
+
+Pokemon are creatures that can be caught and trained by trainers. Each Pokemon has unique abilities and moves. Pokemon come in different types like Fire, Water, Electric, and Grass. Pokemon can evolve and become stronger as they level up.
+
+Types of Pokemon
+
+There are 18 different types of Pokemon. Fire type Pokemon are strong against Grass and Bug types. Water type Pokemon are strong against Fire and Ground types. Electric type Pokemon are strong against Water and Flying types. Grass type Pokemon are strong against Water, Ground, and Rock types.
+
+Pokemon Abilities
+
+Each Pokemon has one or two abilities. Abilities provide special effects in battle. Some abilities boost certain types of moves. Other abilities protect Pokemon from status conditions. Hidden abilities are rare and special.
+
+Pokemon Moves
+
+Pokemon can learn moves by leveling up. Moves can also be learned using Technical Machines. Moves have different power levels and effects. Some moves deal damage to opponents. Other moves change the Pokemon status or stats.
+
+Pokemon Evolution
+
+Evolution makes a Pokemon stronger. Pokemon evolve at certain levels. Some Pokemon evolve using special stones. Others evolve through trading with other trainers. Evolution increases the Pokemon base stats.
+
+Pokemon Battle System
+
+In battles, two Pokemon fight each other. The trainer commands the Pokemon to use moves. Type advantages affect battle outcomes. Speed determines who attacks first. Battles give Pokemon experience points.
+
+Pokemon Stats
+
+Each Pokemon has six main stats. HP is how much health the Pokemon has. Attack is the power of physical moves. Defense reduces damage from physical attacks. Special Attack is the power of special moves. Special Defense reduces special attack damage. Speed determines turn order in battle.
+
+Pokemon Habitats
+
+Water Pokemon live near water environments. Grass Pokemon live in forests. Electric Pokemon live near power sources. Rock Pokemon live in caves. Dragon Pokemon are very rare and hard to find.
+
+Legendary Pokemon
+
+Legendary Pokemon are extremely rare and powerful. They usually appear once in a game. Articuno, Zapdos, and Moltres are legendary birds. Mewtwo is a legendary psychic type. Catching legendary Pokemon is very difficult.
